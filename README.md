@@ -259,7 +259,7 @@ Suitable for: 100+ websites or high-traffic sites
 
 1. **Navigate to Applications** section
 2. **Click on your application**
-3. **Note the staging URL** (e.g., `app-123.kloudbean.io`)
+3. **Note the staging URL** (e.g., `app-123.kloudbeansite.com`)
 
 ### 5.2 Configure Git Integration
 
@@ -424,35 +424,9 @@ Configure app settings:
 3. Restart application to apply changes
 ```
 
-### 7.4 Custom Build Commands
-
-For special build requirements:
-```bash
-1. Applications → [Your App] → Settings → Build Settings
-2. Build Command: npm run build
-3. Output Directory: dist
-4. Install Command: npm install
-5. Node Version: 18.x (or as needed)
-```
-
 ## 🔍 Troubleshooting
 
 ### Common Issues and Solutions
-
-#### Build Failures
-```bash
-Issue: "Build failed - command not found"
-Solution: 
-- Check package.json scripts section
-- Verify build command in KloudBean matches
-- Ensure all dependencies listed
-
-Issue: "Module not found errors"  
-Solution:
-- Run npm install locally to verify dependencies
-- Check for missing packages in package.json
-- Verify import paths are correct
-```
 
 #### Deployment Issues
 ```bash
@@ -527,37 +501,40 @@ Total for 5 websites: $200-400/month
 
 #### KloudBean VibeCode Solution:
 ```yaml
-AI Platform: $25/month
-KloudBean Server (4GB): $20/month
+AI Platform: $0/month
+KloudBean Server (4GB): $48/month
 Custom domains: Included (unlimited)
 SSL certificates: Included (auto-renewal)
 CDN: Included (global)
 Backups: Included (automated)
 Unlimited applications: Included
+Supabase: On kloudbean $0
 
-Total for unlimited websites: $45/month
+Total for unlimited websites: $48/month
 ```
 
 ### Server Sizing Guide
 
 #### 1GB Server ($8/month):
-- **Capacity**: 5-15 small websites
+- **Capacity**: 40-50 small websites
 - **Best for**: Personal projects, portfolios
 - **RAM per site**: ~50-150MB
 - **Concurrent users**: 100-500
 
-#### 4GB Server ($20/month):
+#### 4GB Server ($48/month):
 - **Capacity**: 40-50+ websites  
 - **Best for**: Agencies, multiple clients
 - **RAM per site**: ~80-200MB
 - **Concurrent users**: 1,000-5,000
+- **Supabase**: unlimited (no metered billing)
 
-#### 8GB Server ($40/month):
-- **Capacity**: 100+ websites
+#### 8GB Server ($96/month):
+- **Capacity**: 200+ websites
 - **Best for**: Large agencies, SaaS platforms
 - **RAM per site**: ~80-300MB
 - **Concurrent users**: 5,000-15,000
-
+- **Supabase**: unlimited (no metered billing)
+  
 ## 📈 Scaling Your VibeCode Production
 
 ### Performance Optimization
@@ -649,7 +626,7 @@ Total for unlimited websites: $45/month
 - **Documentation**: Detailed guides and references
 
 ### Useful Links:
-- [KloudBean Dashboard](https://app.kloudbean.com)
+- [KloudBean Dashboard](https://console.kloudbean.com)
 - [GitHub Documentation](https://docs.github.com)
 - [Lovable Documentation](https://docs.lovable.dev)
 - [DNS Checker Tools](https://dnschecker.org)
@@ -672,7 +649,7 @@ Found an error or want to improve this guide?
 
 **Created by**: Vikram, Founder of KloudBean  
 **Purpose**: Simplify VibeCode app deployment for creators worldwide  
-**Last Updated**: 2024  
+**Last Updated**: 2025  
 **Version**: 1.0
 
 ---
